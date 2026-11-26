@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Indonesia in numbers</title>
+<meta name="description" content="Indonesia's key national statistics in one place: population, GDP, inflation, unemployment and poverty, each with its source and year.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="NusaStat home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-name">NusaStat</span>
+      <span class="brand-sub">Indonesia in numbers</span>
+    </a>
+    <div class="search-box">
+      <label class="visually-hidden" for="search">Search indicators</label>
+      <input id="search" type="search" placeholder="Search an indicator — try “inflation”" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+    <nav class="main-nav" aria-label="Sections">
+      <a data-route="" href="#/">Overview</a>
+      <a data-route="economy" href="#/economy">Economy</a>
+      <a data-route="people" href="#/people">People</a>
+      <a data-route="labour" href="#/labour">Labour</a>
+      <a data-route="regions" href="#/regions">Provinces</a>
+      <a data-route="sources" href="#/sources">Sources</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><b>NusaStat</b> — an independent statistics site. Figures from Statistics
+    Indonesia (BPS), the World Bank, the United Nations, the OECD and the ILO;
+    each figure on this site names its source and year. Not affiliated with any
+    of those publishers. Data shown is the 2024 vintage, the latest complete year.</p>
+    <p><a href="#/sources">Sources &amp; methods</a> · All data is bundled with this page; the site makes no network requests.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
